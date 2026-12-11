@@ -6,53 +6,38 @@ We study the trading-card market and build Cardinal, a market data terminal for 
 
 </div>
 
-<p align="center">
-  <a href="https://cardinal.onelab.im/"><img alt="Open Cardinal" src="https://img.shields.io/badge/Open_Cardinal-A52A38?style=for-the-badge"></a>
-  <a href="https://onelab.im/cardinal/docs"><img alt="Pricing API docs" src="https://img.shields.io/badge/Pricing_API_Docs-30363D?style=for-the-badge"></a>
-  <a href="https://onelab.im/"><img alt="One Lab website" src="https://img.shields.io/badge/One_Lab-30363D?style=for-the-badge"></a>
-</p>
-
 ## Cardinal
 
-Look up an exact card, grade, or sealed product, compare daily reference prices and price history, and follow a live feed of completed sales from traditional and onchain marketplaces. Cardinal also brings together watchlists, portfolios, release calendars, market news, and an AI assistant for card research.
-
-The public pricing API gives developers keyless access to catalog lookup, current reference prices, historical series, and downloads.
-
-## How Cardinal is built
-
-**Application.** SvelteKit, Svelte, TypeScript, and Bun power the terminal and its user API on Vercel. Better Auth handles sign-in, Drizzle persists accounts, watchlists, and portfolios in PostgreSQL, and Lightweight Charts renders price histories.
+Find exact cards, grades, and sealed products, compare daily prices and historical charts, and follow completed sales from traditional and onchain marketplaces. Cardinal also brings together watchlists, portfolios, a release calendar, market news, and an AI research assistant.
 
 <p>
-  <a href="https://svelte.dev/docs/kit"><img alt="SvelteKit" src="https://img.shields.io/badge/SvelteKit-AD2A00?style=flat-square&amp;logo=svelte&amp;logoColor=white"></a>
-  <a href="https://svelte.dev/"><img alt="Svelte 5" src="https://img.shields.io/badge/Svelte-5-AD2A00?style=flat-square&amp;logo=svelte&amp;logoColor=white"></a>
-  <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-245B99?style=flat-square&amp;logo=typescript&amp;logoColor=white"></a>
-  <a href="https://bun.com/"><img alt="Bun" src="https://img.shields.io/badge/Bun-30363D?style=flat-square&amp;logo=bun&amp;logoColor=white"></a>
-  <a href="https://better-auth.com/"><img alt="Better Auth" src="https://img.shields.io/badge/Better_Auth-30363D?style=flat-square"></a>
-  <a href="https://orm.drizzle.team/"><img alt="Drizzle" src="https://img.shields.io/badge/Drizzle-30363D?style=flat-square&amp;logo=drizzle&amp;logoColor=C5F74F"></a>
-  <a href="https://vercel.com/"><img alt="Vercel" src="https://img.shields.io/badge/Vercel-30363D?style=flat-square&amp;logo=vercel&amp;logoColor=white"></a>
+  <a href="https://cardinal.onelab.im/"><img alt="Cardinal" src="https://img.shields.io/badge/Cardinal-6C47FF?style=flat-square"></a>
 </p>
 
-**Data Engine.** Rust services run on Railway with Tokio for async work and Axum for HTTP. Data Engine collects marketplace data, matches it to the catalog, and serves it to Cardinal. Toasty manages catalog and editorial records in PostgreSQL. Tinybird serves completed sales and daily price series as separate datasets, and Hugging Face archives original source records.
+The [pricing API](https://onelab.im/cardinal/docs) offers keyless access to catalog lookup, current reference prices, historical series, and downloads.
+
+## Tech Stack
 
 <p>
-  <a href="https://www.rust-lang.org/"><img alt="Rust" src="https://img.shields.io/badge/Rust-30363D?style=flat-square&amp;logo=rust&amp;logoColor=white"></a>
-  <a href="https://docs.rs/axum/"><img alt="Axum" src="https://img.shields.io/badge/Axum-30363D?style=flat-square"></a>
-  <a href="https://tokio.rs/"><img alt="Tokio" src="https://img.shields.io/badge/Tokio-30363D?style=flat-square"></a>
-  <a href="https://github.com/tokio-rs/toasty"><img alt="Toasty" src="https://img.shields.io/badge/Toasty-30363D?style=flat-square"></a>
-  <a href="https://www.postgresql.org/"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-315980?style=flat-square&amp;logo=postgresql&amp;logoColor=white"></a>
-  <a href="https://www.tinybird.co/"><img alt="Tinybird" src="https://img.shields.io/badge/Tinybird-30363D?style=flat-square"></a>
-  <a href="https://railway.com/"><img alt="Railway" src="https://img.shields.io/badge/Railway-30363D?style=flat-square&amp;logo=railway&amp;logoColor=white"></a>
-  <a href="https://huggingface.co/docs/hub/datasets-overview"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-30363D?style=flat-square&amp;logo=huggingface&amp;logoColor=FFD21E"></a>
+  <a href="https://svelte.dev/"><img alt="Svelte 5" src="https://img.shields.io/badge/Svelte_5-D83400?style=flat-square&amp;logo=svelte&amp;logoColor=white"></a>
+  <a href="https://svelte.dev/docs/kit"><img alt="SvelteKit" src="https://img.shields.io/badge/SvelteKit-D83400?style=flat-square&amp;logo=svelte&amp;logoColor=white"></a>
+  <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-206ACA?style=flat-square&amp;logo=typescript&amp;logoColor=white"></a>
+  <a href="https://bun.com/"><img alt="Bun" src="https://img.shields.io/badge/Bun-9C3BAE?style=flat-square&amp;logo=bun&amp;logoColor=white"></a>
+  <a href="https://www.rust-lang.org/"><img alt="Rust" src="https://img.shields.io/badge/Rust-BC401D?style=flat-square&amp;logo=rust&amp;logoColor=white"></a>
+  <a href="https://docs.rs/axum/"><img alt="Axum" src="https://img.shields.io/badge/Axum-A93173?style=flat-square"></a>
+  <a href="https://orm.drizzle.team/"><img alt="Drizzle" src="https://img.shields.io/badge/Drizzle-427500?style=flat-square&amp;logo=drizzle&amp;logoColor=white"></a>
+  <a href="https://www.postgresql.org/"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-2367BE?style=flat-square&amp;logo=postgresql&amp;logoColor=white"></a>
+  <a href="https://www.tinybird.co/"><img alt="Tinybird" src="https://img.shields.io/badge/Tinybird-007D68?style=flat-square"></a>
+  <a href="https://vercel.com/"><img alt="Vercel" src="https://img.shields.io/badge/Vercel-354CC9?style=flat-square&amp;logo=vercel&amp;logoColor=white"></a>
+  <a href="https://railway.com/"><img alt="Railway" src="https://img.shields.io/badge/Railway-6C47FF?style=flat-square&amp;logo=railway&amp;logoColor=white"></a>
+  <a href="https://ai-sdk.dev/"><img alt="AI SDK" src="https://img.shields.io/badge/AI_SDK-9B39CB?style=flat-square"></a>
 </p>
 
-**AI research.** The AI SDK streams answers and runs typed tools for catalog, price, and sales lookups. OpenRouter connects the assistant to its models.
+Cardinal runs on **SvelteKit, Svelte 5, TypeScript, and Bun** on Vercel. Better Auth and Drizzle handle sign-in and user data with PostgreSQL. Lightweight Charts renders price history, and the AI SDK streams research through OpenRouter.
 
-<p>
-  <a href="https://ai-sdk.dev/"><img alt="AI SDK" src="https://img.shields.io/badge/AI_SDK-30363D?style=flat-square&amp;logo=vercel&amp;logoColor=white"></a>
-  <a href="https://openrouter.ai/"><img alt="OpenRouter" src="https://img.shields.io/badge/OpenRouter-30363D?style=flat-square"></a>
-</p>
+**Data Engine** runs Rust services on Railway with Axum and Tokio. It matches marketplace data to the catalog, stores catalog and editorial records in PostgreSQL through Toasty, and serves sales and daily prices as separate datasets in Tinybird. Hugging Face stores the source archive.
 
-## Public projects
+## Open Source Projects
 
 | Project | What we're building | Links |
 | --- | --- | --- |
