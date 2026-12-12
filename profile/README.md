@@ -10,7 +10,7 @@ Market data for collectibles.
 
 **Cardinal is a market data and research terminal for collectors and dealers, starting with graded Pokémon and sports cards.** It also supports sealed products where data is available.
 
-Search for an exact printing and grade, then see its daily price history alongside completed sales matched across traditional and onchain marketplaces. Price Check shows reference prices and recent sales by venue for the grade you select. The terminal also brings together the live sales tape, watchlists, market news, and release calendars.
+Search for an exact printing and grade, then see its daily price history alongside completed sales matched across traditional and onchain marketplaces, including sales of tokenized physical cards from Collector Crypt on Solana. Price Check shows reference prices and recent sales by venue for the grade you select. The terminal also brings together the live sales tape, watchlists, market news, and release calendars.
 
 Ask Cardinal AI about a specific card and get an interactive price chart alongside matching sales. Apps and agents can use the keyless pricing API to find the same card or sealed product and retrieve its latest reference price or download its history.
 
@@ -18,7 +18,7 @@ Ask Cardinal AI about a specific card and get an interactive price chart alongsi
   <a href="https://cardinal.onelab.im/"><img alt="Cardinal" src="https://img.shields.io/badge/Cardinal-6C47FF?style=flat-square"></a>
 </p>
 
-[Product overview](https://onelab.im/c) · [Why Cardinal](https://onelab.im/why) · [Pricing API](https://onelab.im/cardinal/docs)
+[Product overview](https://onelab.im/c) · [Why Cardinal](https://onelab.im/cardinal/why) · [Pricing API](https://onelab.im/cardinal/docs)
 
 ## Tech Stack
 
